@@ -1,0 +1,185 @@
+{
+  "BeamLayers": [
+    "*BEAM*",
+    "*BM",
+    "CNB*",
+    "*CONCEAL*"
+  ],
+  "ColumnLayers": [
+    "COL*",
+    "*-COL*",
+    "*_COL*",
+    "*COLUMN*"
+  ],
+  "WallLayers": [
+    "*WALL*"
+  ],
+  "SlabEdgeLayers": [
+    "*SLAB*EDGE*",
+    "*EDGE*SLAB*",
+    "*SLABEDGE*"
+  ],
+  "OpeningLayers": [
+    "*OPENING*",
+    "*VOID*",
+    "*SHAFT*",
+    "*CUTOUT*",
+    "*CUT-OUT*"
+  ],
+  "ColumnBlockNames": [
+    "*COL*",
+    "*COLUMN*"
+  ],
+  "IgnoreHiddenLayers": true,
+  "BeamRepresentation": "Auto",
+  "CenterlineBeamWidthIn": 0,
+  "KeepWallOnlyStructures": true,
+  "UnitsPerInch": null,
+  "SnapToleranceIn": 0.05,
+  "MinSpanIn": 8,
+  "MinBeamWidthIn": 3,
+  "MaxBeamWidthIn": 18,
+  "JogOffsetIn": 3.27,
+  "BendRunIn": 2.31,
+  "BendAnchor": "End",
+  "SpanConvention": "Clear",
+  "JogSense": 1,
+  "OpeningLabelWords": [
+    "LIFT",
+    "STAIR",
+    "OPENING",
+    "CUT-OUT",
+    "CUTOUT",
+    "VOID",
+    "SHAFT",
+    "DUCT"
+  ],
+  "ReviewSmallPanelMaxSpanIn": 72,
+  "AutoConfirmSmallCellsWhenOpeningsMarked": true,
+  "CrankedBarSpacingIn": 6,
+  "AddExtraBarsAtDiscontinuousEnds": true,
+  "ExtraBarOffsetIn": 5.08,
+  "EdgeStripMaxDepthIn": 36,
+  "NarrowPanelBetweenBeams": true,
+  "BandToleranceIn": 1,
+  "LateralShiftStepIn": 6,
+  "EndOverhangToleranceIn": 0.5,
+  "ContinuityAtSupports": false,
+  "ContinuityMinSpanIn": 108,
+  "ExtraBarsAt": "DiscontinuousEnds",
+  "JogPattern": "Mirrored",
+  "ParallelExtraOffset1In": 4.77,
+  "ParallelExtraOffset2In": 0.13,
+  "SecondBarLinetype": "HIDDEN",
+  "ExtraBarsSolid": true,
+  "SecondBarLinetypeScale": 5,
+  "BendStationTable": [],
+  "ScopeGrowMaxIn": 72,
+  "BendRoundToIn": 0,
+  "MoveBarsToFit": true,
+  "BarsMayRunThroughColumns": true,
+  "JogFlipWhenOtherSpanOverIn": 0,
+  "StraightBarsMaxSpanIn": 0,
+  "StraightBarsBelowSpanIn": 100,
+  "StraightBarsAcrossNeighbours": true,
+  "OneLabelPerStraightRow": false,
+  "StraightBarsStripMinIn": 30,
+  "BridgeBeamGapsUpToIn": 10,
+  "KeepBarsWhenNoClearLine": true,
+  "CrankThroughNeighbourBelowIn": 50,
+  "InteriorStripsStraight": true,
+  "StackedPanelsShareDetail": true,
+  "StackedSpanToleranceIn": 6,
+  "ConcealedBeamPosition": "CenterOrColumn",
+  "ConcealedBeamDrawOnly": true,
+  "ConcealedBeamBarsRunStraight": false,
+  "LearnFromReference": false,
+  "ReferenceLayers": [
+    "REINF"
+  ],
+  "ReferenceLabelLayers": [
+    "REINF",
+    "DIM"
+  ],
+  "StraightShortSpanWhenLongOverShort": 2.2,
+  "StraightBarsMaxLongSideIn": 128,
+  "StraightBarsMaxShortSideIn": 54,
+  "AddAnnotations": true,
+  "DimStyle": "Rohith",
+  "StationDimText": "",
+  "StationDimText1": "",
+  "LabelAlongX": 0.23,
+  "LabelAlongY": 0.75,
+  "StationDimOffset1In": 3.69,
+  "StationDimOffset2In": 4.07,
+  "DistributionDimOffsetIn": 18,
+  "SpanLabels": [],
+  "PanelLabels": [],
+  "PanelLabelMaxLongSideIn": 107,
+  "BothWaysWord": "Bothways",
+  "DistributionTextFormat": "{\\H0.55556x;<>}",
+  "LabelTextStyle": "ARIALA",
+  "LabelTextHeightIn": 4.792,
+  "LabelTextColor": 20,
+  "DimColor": 20,
+  "DimScale": 1.5,
+  "DimArrowIn": 2,
+  "StationDimTextIn": 4,
+  "DimTextStyle": "ARIALA",
+  "DotRadiusIn": 0.6,
+  "SkipSizeDimWhenNoRoom": true,
+  "PanelLabelMinLongSideIn": 59,
+  "OpeningNameLargeMinSideIn": 70,
+  "OpeningNameLarge": "STAIRCASE",
+  "OpeningNameSmall": "LIFT",
+  "ConcealedBeamSpanIn": 180,
+  "ConcealedBeamWidthIn": 8,
+  "ConcealedBeamLabel": "",
+  "ConcealedBeamColumnWithinIn": 24,
+  "ConcealedBeamLayer": "SLABCRANK-CB",
+  "ConcealedBeamColor": 8,
+  "ConcealedBeamHatch": "ANSI37",
+  "ConcealedBeamHatchScale": 30,
+  "ConcealedBeamHatchColor": 8,
+  "BarSizes": [
+    {
+      "MaxLongSpanIn": 130,
+      "LongDia": 8,
+      "ShortDia": 8
+    },
+    {
+      "MaxLongSpanIn": 240,
+      "LongDia": 8,
+      "ShortDia": 10
+    },
+    {
+      "MaxLongSpanIn": 100000,
+      "LongDia": 10,
+      "ShortDia": 10
+    }
+  ],
+  "SpanSpacings": [
+    {
+      "MinIn": 0,
+      "MaxIn": 199.99,
+      "Text": "6"
+    },
+    {
+      "MinIn": 200,
+      "MaxIn": 100000,
+      "Text": "5"
+    }
+  ],
+  "PanelSpacings": [
+    {
+      "MinIn": 0,
+      "MaxIn": 100000,
+      "Text": "6"
+    }
+  ],
+  "CrankLayer": "SLABCRANK-GENERATED",
+  "CrankColor": 3,
+  "InspectLayer": "SLABCRANK-INSPECT",
+  "InspectTextHeightIn": 4,
+  "ReportFolder": ""
+}

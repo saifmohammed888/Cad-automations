@@ -1,0 +1,9 @@
+bin/
+obj/
+*.dll
+*.pdb
+*.dwg
+*.bak
+*.zip
+autodesk_backup_code.txt
+
